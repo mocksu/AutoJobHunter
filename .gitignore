@@ -1,0 +1,13 @@
+record.txt
+# Ignore output folders
+outputs/
+# Ignore personal resumes
+resume/*.pdf
+resume/*.txt
+!resume/sample_resume.pdf
+# Python caches
+__pycache__/
+*.pyc
+.DS_Store
+job_hunter_env/
+browser_profile/

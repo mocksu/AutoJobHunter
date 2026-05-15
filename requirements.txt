@@ -1,0 +1,5 @@
+pandas
+python-jobspy
+langchain-ollama
+langchain-core
+PyPDF2
